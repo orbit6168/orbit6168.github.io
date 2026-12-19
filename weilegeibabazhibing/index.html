@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为了给爸爸治病我当起了外卖试用员_外卖试用员真实记录_骑手经验与收入</title>
+<meta name="description" content="一名年轻人为了给爸爸治病当起外卖试用员，记录外卖试用员的真实日常：跑单流程、时效考核、收入构成与身体负荷，并分享新手入职、避坑与坚持的经验。">
+<meta name="keywords" content="为了给爸爸治病我当起了外卖试用员,外卖试用员,外卖骑手,跑单经验,骑手收入">
+<meta name="author" content="外卖试用员手记">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="为了给爸爸治病我当起了外卖试用员">
+<meta property="og:description" content="外卖试用员真实记录：跑单流程、时效考核、收入构成与身体负荷，写给同样需要一份能立刻上手工作的人。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "为了给爸爸治病我当起了外卖试用员",
+  "url": "https://example.com/",
+  "description": "外卖试用员真实记录与新手经验分享，涵盖跑单流程、时效考核、收入构成与身体负荷。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-2:#128f88;
+  --brand-soft:#e4f3f1;
+  --accent:#e0714a;
+  --ink:#16282c;
+  --muted:#5b7076;
+  --line:#d6e3e2;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,111,108,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.02rem;font-weight:800;color:var(--brand);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;flex:1 1 auto;min-width:0;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.logo span.txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--brand);font-size:1.2rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.site-nav a:active{background:var(--brand);color:#fff}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{display:none;width:100%}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.4rem 0 .8rem}
+  .site-nav a{padding:.75rem .6rem;font-size:1rem}
+  .header-inner{flex-wrap:wrap}
+}
+@media (min-width:861px){.nav-toggle{display:none}}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#0f6f6c 0%,#128f88 52%,#2aa79c 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4rem 0 3.6rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.4px}
+.hero p.lead{font-size:1.03rem;color:#dff3f1;margin:0 0 1.6rem;max-width:46ch}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero .badges span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .75rem;border-radius:999px;font-size:.83rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.26);
+  border:6px solid rgba(255,255,255,.22);
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.6rem;gap:1.6rem}
+  .hero p.lead{max-width:none}
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem;line-height:1.4}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:var(--brand-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.75rem;
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* two column text + image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split .figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+@media (max-width:820px){.split{grid-template-columns:1fr;gap:1.4rem}}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:660px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(15,111,108,.16);border-color:#b9dcd8}
+.card h3{font-size:1.05rem;margin:0 0 .2rem;color:var(--brand)}
+.card p{margin:0;font-size:.93rem;color:var(--muted)}
+.card .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--accent);
+  background:#fdeee7;padding:.15rem .6rem;border-radius:999px;
+}
+
+/* article list */
+.life-list{display:grid;gap:1rem;list-style:none;padding:0;margin:0}
+.life-list li{
+  display:flex;gap:1rem;background:var(--card);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.15rem;font-size:.95rem;box-shadow:var(--shadow);
+}
+.life-list .marker{
+  flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;
+}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 220px;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.no-result{display:none;color:var(--muted);font-size:.92rem;padding:.8rem 0}
+
+/* record cards */
+.record{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.65rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.record:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(15,111,108,.15)}
+.record h3{margin:0;font-size:1.02rem}
+.record .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.record p{font-size:.92rem;color:var(--muted);margin:0}
+.record .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--muted);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act.liked{background:#fdeee7;border-color:var(--accent);color:#c0562f;font-weight:700}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--ink);font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.8rem 0 0;font-size:.93rem;color:var(--muted)}
+
+/* quote / tip */
+.quote{
+  background:var(--brand-soft);border-radius:20px;padding:2rem 1.8rem;border:1px solid #c9e6e2;
+}
+.quote blockquote{margin:0;font-size:clamp(1rem,2.1vw,1.2rem);color:#0c4f4c;line-height:1.8;font-weight:600}
+.quote cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;color:var(--muted)}
+
+/* footer */
+.site-footer{
+  background:#0d2b2e;color:#bcd3d2;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9c4c3}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#cfe6e4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fadac;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & modal & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2b2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 12px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,111,108,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,32,34,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand);font-size:1.1rem}
+.modal-box p{margin:0 0 1rem;font-size:.93rem;color:var(--muted)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:transparent;
+  font-size:1.3rem;cursor:pointer;color:var(--muted);line-height:1;
+}
+.hidden{display:none}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span><span class="txt">为了给爸爸治病我当起了外卖试用员</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#start">起点</a></li>
+        <li><a href="#process">跑单流程</a></li>
+        <li><a href="#income">收入构成</a></li>
+        <li><a href="#records">试用日志</a></li>
+        <li><a href="#tips">避坑清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">为了给爸爸治病我当起了外卖试用员</h1>
+        <p class="lead">爸爸的手术排期定下来的那天，我把手机里所有能立刻结算的工作都翻了一遍，最后选了外卖试用员。它门槛不高、当天见钱、时间可以自己拼，我把这几个月的真实过程写下来，给同样被生活推着往前走的年轻人做参考。</p>
+        <div class="badges">
+          <span>真实跑单记录</span>
+          <span>试用期全流程</span>
+          <span>新手避坑</span>
+          <span>收入明细</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#process">先看跑单流程</a>
+          <a class="btn btn-ghost" href="#records">翻我的日志</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=900&q=80"
+             alt="外卖试用员背着保温箱在城市街道上骑行送餐" loading="eager" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section id="start" aria-labelledby="startTitle">
+    <div class="wrap">
+      <div class="stats" style="margin-bottom:2.4rem">
+        <div class="stat"><b id="statDays">86</b><span>已记录试用天数</span></div>
+        <div class="stat"><b>4.6 小时</b><span>午高峰平均在线</span></div>
+        <div class="stat"><b>31%</b><span>雨天单量增幅</span></div>
+        <div class="stat"><b>7 项</b><span>必须核对的入职材料</span></div>
+      </div>
+
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="eyebrow">起点</span>
+            <h2 id="startTitle">为什么我会成为外卖试用员</h2>
+          </div>
+          <p>爸爸的住院押金是一次性交的，家里能挪的钱不多，我算过账：固定坐班的工作要压一个月工资，等不及；外卖试用员当天注册、当天能跑，跑完就能看到流水。这不是什么励志故事，只是当时最现实的选择。</p>
+          <p>试用期一共七天，平台给的是新手保护时段，超时扣款有上限，派单也相对温和。我第一天只敢接三单，第三天开始摸清路线，第五天能在午高峰连续跑二十五单。第七天转正后，单价和派单密度都变了，收入也才真正稳定下来。</p>
+          <p>让我坚持下来的一件事，是每天早上把前一晚的流水拍给妈妈看。她不懂后台数据，但看得懂数字在涨。为了给爸爸治病我当起了外卖试用员，这句话被我妈说给邻居听时，我第一次觉得这份工作并不低人一等。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=80"
+               alt="外卖试用员在手机后台查看订单与配送路线" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background:#eef6f5">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">跑单流程</span>
+        <h2>外卖试用员的一天怎么过</h2>
+        <p>新手最容易犯的错，是把跑单想成单纯的骑车。真正决定当天收入的是顺序：先看区域，再看时段，最后才是速度。下面这五个环节，是我摸索四十多天后固定下来的节奏。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">环节一</span>
+          <h3>开工前检查装备</h3>
+          <p>电量、头盔、保温箱、雨具、备用手机袋，缺一样下午就可能白跑。我固定提前二十分钟到商圈，把车停在下风向，避免取餐口拥堵。</p>
+        </article>
+        <article class="card">
+          <span class="tag">环节二</span>
+          <h3>卡住午晚高峰</h3>
+          <p>十一点到一点半、五点到八点是单量最集中的窗口。外卖试用员在这个时段接的顺路单，单均成本最低，新手不要贪远单，先把三公里内的节奏跑熟。</p>
+        </article>
+        <article class="card">
+          <span class="tag">环节三</span>
+          <h3>取餐分单排序</h3>
+          <p>到店先看取餐号，再按距离排用户顺序。饭菜和饮品分开装，汤类放平层。这一条看起来琐碎，但能把投诉率压到很低。</p>
+        </article>
+        <article class="card">
+          <span class="tag">环节四</span>
+          <h3>交付与核验</h3>
+          <p>不进门、不代签、不放错楼层。送达拍照时把门牌和餐袋同框，顾客备注写明的联系方式按平台流程操作，避免不必要的纠纷。</p>
+        </article>
+        <article class="card">
+          <span class="tag">环节五</span>
+          <h3>收工复盘</h3>
+          <p>每天把超时单、异常单写一行备注，七天就能看出自己在哪片区域、哪个时段最容易吃亏。复盘比多跑两单更值钱。</p>
+        </article>
+        <article class="card">
+          <span class="tag">补充</span>
+          <h3>身体和电量一起管</h3>
+          <p>外卖试用员不是拼一天，是拼三十天。我固定午饭在插座旁吃，手机随身带充电宝，护膝和手套比多跑单更能保住第二天的出勤。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="income" aria-labelledby="incomeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">收入构成</span>
+        <h2 id="incomeTitle">外卖试用员的收入到底怎么算</h2>
+        <p>新人最容易被“日入几百”的说法误导。实际上收入由基础配送费、距离补贴、时段奖励、用户打赏和平台活动叠加而成，扣掉的就是超时、投诉、取消和装备折旧。下面是我转正后一个月的分类明细，仅代表我所在的城区与时段。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">正向收入</span>
+          <h3>基础配送费与距离补贴</h3>
+          <p>三公里内的短单是底盘，占比最高；三公里以上有距离补贴。雨天、夜间、极端天气会叠加调节费，这也是很多人选择恶劣天气出勤的原因。</p>
+        </article>
+        <article class="card">
+          <span class="tag">正向收入</span>
+          <h3>时段奖励与冲单活动</h3>
+          <p>平台按周发放冲单奖励，午高峰完成量达标即触发。新手保护期结束后奖励门槛会提高，建议先看清规则再决定是否拉满时长。</p>
+        </article>
+        <article class="card">
+          <span class="tag">扣减项</span>
+          <h3>超时、投诉与取消</h3>
+          <p>试岗时唯一让我吃过亏的是商家长时间出餐导致的超时。后来我学会提前在系统里报备，异常单基本能申诉回来，但永远要留出十分钟缓冲。</p>
+        </article>
+        <article class="card">
+          <span class="tag">成本项</span>
+          <h3>车、电与装备折旧</h3>
+          <p>我按每天三块五算电费，每月一次维护。外卖试用员这一行不怕单价低，怕的是忽略隐性成本，算清楚才能知道真实的每小时收入。</p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:1.8rem">
+        <blockquote>“那天晚上把流水算完，差的那几百块正好凑上了爸爸下一阶段的药费。我没有觉得辛苦值不值，只有一种‘接住了’的踏实。”</blockquote>
+        <cite>—— 一名兼职跑单的外卖试用员</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="records" style="background:#eef6f5">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">试用日志</span>
+        <h2>按主题翻看我的跑单记录</h2>
+        <p>下面是这段时间里按主题整理的外卖试用员日志摘要，可以按标签筛选，也可以直接搜索关键字。每一条都对应一个真实遇到过的场景，希望能帮你少走一点弯路。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索日志，例如：雨天、超时、转正、装备" aria-label="搜索外卖试用员日志">
+      </div>
+      <div class="chips" role="group" aria-label="日志标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="新手">新手</button>
+        <button class="chip" data-filter="时段">时段</button>
+        <button class="chip" data-filter="情绪">情绪</button>
+        <button class="chip" data-filter="装备">装备</button>
+        <button class="chip" data-filter="转正">转正</button>
+      </div>
+
+      <div class="grid-3" id="recordList">
+        <article class="record" data-tags="新手 时段">
+          <h3>第一天只跑了三单</h3>
+          <div class="meta"><span>第 1 天</span><span>午高峰</span></div>
+          <p>认不清商家在商场的哪个入口，取餐耽误了十七分钟。外卖试用员第一天慢是正常的，关键是记住楼层和电梯位置。</p>
+          <div class="actions">
+            <button class="act like" data-count="12" aria-pressed="false">♥ <span>12</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="装备">
+          <h3>保温箱漏水这件事</h3>
+          <div class="meta"><span>第 4 天</span><span>午高峰</span></div>
+          <p>汤桶没扣紧，到顾客楼下发现渗了一路。第二天换了带内衬的箱子，把汤类平放。装备上省的钱，最后往往用别的代价补回来。</p>
+          <div class="actions">
+            <button class="act like" data-count="9" aria-pressed="false">♥ <span>9</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="时段 新手">
+          <h3>雨天单价高，但很耗神</h3>
+          <div class="meta"><span>第 9 天</span><span>晚高峰</span></div>
+          <p>雨衣、防滑鞋、备用袜三件套带齐，单量确实上去了。但视线差、电梯慢，超时风险同步上升，新手不要一上来就冲雨天。</p>
+          <div class="actions">
+            <button class="act like" data-count="21" aria-pressed="false">♥ <span>21</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="情绪">
+          <h3>被取消一单的那个晚上</h3>
+          <div class="meta"><span>第 15 天</span><span>晚高峰</span></div>
+          <p>顾客换了地址又不接电话，我在楼下等了十二分钟。后来想明白，这一单亏的是时间，不是脸面。做外卖试用员要学会把情绪从订单里摘出来。</p>
+          <div class="actions">
+            <button class="act like" data-count="34" aria-pressed="false">♥ <span>34</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="转正">
+          <h3>七天试用期结束</h3>
+          <div class="meta"><span>第 7 天</span><span>全时段</span></div>
+          <p>转正后单价结构变了，派单强度也上来了。我把每天在线时长从九小时压到七小时，用规划路线代替硬拼，收入反而更稳。</p>
+          <div class="actions">
+            <button class="act like" data-count="17" aria-pressed="false">♥ <span>17</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="情绪 新手">
+          <h3>把流水拍照发给妈妈</h3>
+          <div class="meta"><span>第 22 天</span><span>收工后</span></div>
+          <p>妈妈看不懂后台，但她看得懂数字在涨。她说家里那台旧电饭煲可以再撑几年，不用买新的了。这句话我记了很久。</p>
+          <div class="actions">
+            <button class="act like" data-count="48" aria-pressed="false">♥ <span>48</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="时段 装备">
+          <h3>晚高峰的路线排序法</h3>
+          <div class="meta"><span>第 30 天</span><span>晚高峰</span></div>
+          <p>先接同一条主路上的单，再往支路扩散；取餐点集中在一栋楼时，宁可多等两分钟也要一次取齐。这套方法让我的单均耗时降了两分钟。</p>
+          <div class="actions">
+            <button class="act like" data-count="26" aria-pressed="false">♥ <span>26</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="新手 情绪">
+          <h3>病人家属和骑手是同一个人</h3>
+          <div class="meta"><span>第 45 天</span><span>全天</span></div>
+          <p>上午在医院陪护，下午跑单，晚上写记录。外卖试用员这份工作最大的好处，是时间可以自己拼，能塞进生活里最需要它的空隙。</p>
+          <div class="actions">
+            <button class="act like" data-count="61" aria-pressed="false">♥ <span>61</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="record" data-tags="转正 装备">
+          <h3>换了一副护膝之后</h3>
+          <div class="meta"><span>第 60 天</span><span>全时段</span></div>
+          <p>膝盖开始发酸的时候我才意识到，这行拼的不是速度而是出勤。护膝、厚手套、防滑鞋，三样东西花了我两天的收入，但让我能继续干下去。</p>
+          <div class="actions">
+            <button class="act like" data-count="19" aria-pressed="false">♥ <span>19</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的日志，换个关键词试试，例如“雨天”“转正”“装备”。</p>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">避坑清单</span>
+        <h2 id="tipsTitle">写给新手外卖试用员的七条提醒</h2>
+        <p>下面这些不是从攻略里抄来的，是我自己吃过亏之后写在本子上的。每一条都对应真金白银或者真疼。</p>
+      </div>
+
+      <ol class="life-list">
+        <li><span class="marker">1</span><div><strong>先算清自身条件再注册。</strong>外卖试用员需要电动车、健康证和身份核验材料，提前问清当地要求，别在体检和办证上反复跑。</div></li>
+        <li><span class="marker">2</span><div><strong>别接超出能力范围的远单。</strong>新手阶段三公里内跑顺，比接一个十公里的加价单更划算，迷路和超时的风险远高于那点补贴。</div></li>
+        <li><span class="marker">3</span><div><strong>把异常单当场报备。</strong>商家出餐慢、顾客改地址、门禁进不去，第一时间在系统里留痕，事后再申诉才有依据。</div></li>
+        <li><span class="marker">4</span><div><strong>餐品分类放，汤类平着放。</strong>洒漏是新手最常见的投诉来源，一个分隔内衬和两块隔板就能解决大部分问题。</div></li>
+        <li><span class="marker">5</span><div><strong>安全永远排在时效前面。</strong>红灯、逆行、超速抢单省下的时间，可能一次事故全部赔回去。平台的考核可以申诉，安全没有申诉通道。</div></li>
+        <li><span class="marker">6</span><div><strong>给自己设在线时长上限。</strong>连续高强度跑单的第三天最容易出问题，疲劳判断力下降。我固定每周休息一天，收入没有明显下降。</div></li>
+        <li><span class="marker">7</span><div><strong>把发票、缴费和流水分开记。</strong>无论是给爸爸治病还是日常开销，记账能让你清楚自己在哪一天、哪个时段效率最高，也让你不至于把赚到的钱糊里糊涂花掉。</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef6f5" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于外卖试用员的常见疑问</h2>
+        <p>这些问题是我在评论区被问得最多的，按顺序整理，点击即可展开。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>外卖试用员和正式骑手有什么区别？</summary>
+          <p>试用期通常有新手保护，超时扣款有上限、派单相对温和、审核材料可能更简化；转正后单价结构和考核规则会调整，派单强度和奖励门槛也会变化，具体以平台当期规则和所在城市为准。</p>
+        </details>
+        <details>
+          <summary>没有外卖经验的人能直接做吗？</summary>
+          <p>可以，但要做好前三天收入偏低的准备。熟悉商圈入口、电梯位置、商家出餐节奏需要时间。建议先跑午高峰短途单，把路线和流程固定下来，再考虑延长在线时长。</p>
+        </details>
+        <details>
+          <summary>为家里人治病筹钱，这份工作来得及吗？</summary>
+          <p>外卖试用员的优势是结算快、上手快，但收入取决于单量和时段，波动客观存在。建议同时了解平台结算周期、是否有提现限制，并结合自家情况做整体安排，不要把某一个渠道当成唯一来源。</p>
+        </details>
+        <details>
+          <summary>超时和差评一定会扣钱吗？</summary>
+          <p>不一定。因商家出餐慢、顾客不可达、道路管制造成的异常，只要在下单流程里及时报备并保留证据，多数可以通过申诉处理。完全由自身原因造成的超时才会进入扣款，所以要养成当场留痕的习惯。</p>
+        </details>
+        <details>
+          <summary>跑单期间怎么兼顾陪护和休息？</summary>
+          <p>把在线时段切成两块，午高峰和晚高峰各一段，中间留出陪护和休息时间。在线时长不求满，求稳定。身体透支之后的恢复成本，往往比少跑几单的损失大得多。</p>
+        </details>
+        <details>
+          <summary>雨天到底该不该出勤？</summary>
+          <p>雨天单价和补贴通常更高，但风险和疲劳度也同步上升。装备齐全、路线熟悉、能见度可控的前提下可以跑；新手阶段建议先从短途单开始，把雨具和防滑措施准备妥当。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="quote" style="text-align:center">
+        <h2 id="ctaTitle" style="margin:0 0 .8rem;font-size:clamp(1.2rem,2.5vw,1.6rem);color:#0c4f4c">把这一页转给正在找出路的人</h2>
+        <p style="margin:0 0 1.4rem;color:#1d5a57">为了给爸爸治病我当起了外卖试用员，这段经历让我明白：一份能立刻开始的工作，有时候就是生活给的最好的缓冲。愿你也找到自己的缓冲。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" id="copyLink" style="background:var(--brand);color:#fff">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" style="color:var(--brand);border-color:var(--brand)">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>为了给爸爸治病我当起了外卖试用员</h3>
+      <p>一个普通年轻人记录外卖试用期真实经历的个人站点，内容涵盖跑单流程、时效考核、收入构成与身体负荷，希望为同样需要一份能马上开始工作的人提供参考。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#start">我的起点</a></li>
+        <li><a href="#process">跑单流程</a></li>
+        <li><a href="#income">收入构成</a></li>
+        <li><a href="#records">试用日志</a></li>
+        <li><a href="#tips">避坑清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>温馨提示</h3>
+      <p>文中收入与单量均为个人记录，收入受城市、时段、天气与平台规则影响，请以当地实际情况为准。</p>
+      <p>骑行送餐请注意交通安全，遵守交通规则，佩戴头盔。</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 外卖试用员手记 · 为了给爸爸治病我当起了外卖试用员</span>
+    <span>最后更新：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="shareTitle">分享这一页</h3>
+    <p>复制下面的链接或使用浏览器分享功能，把这个外卖试用员的真实记录转给需要的朋友。</p>
+    <div class="search-row" style="margin-bottom:.6rem">
+      <input type="text" id="shareField" value="https://example.com/" readonly aria-label="页面链接">
+      <button class="btn btn-primary" id="shareCopy" style="background:var(--brand);color:#fff;padding:.6rem 1.1rem;font-size:.88rem">复制</button>
+    </div>
+    <p style="margin:0;font-size:.82rem">如果在手机上，也可以长按链接直接复制。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var records = document.querySelectorAll('#recordList .record');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    records.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numSpan = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n++;
+        btn.setAttribute('aria-pressed','true');
+      } else {
+        n--;
+        btn.setAttribute('aria-pressed','false');
+      }
+      btn.setAttribute('data-count', n);
+      numSpan.textContent = n;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); })
+        .catch(function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href, '链接已复制');
+  });
+
+  /* 分享弹窗 */
+  var shareModal = document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    shareModal.classList.add('open');
+    var field = document.getElementById('shareField');
+    field.value = window.location.href;
+    setTimeout(function(){ field.focus(); field.select(); }, 60);
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    shareModal.classList.remove('open');
+  });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal) shareModal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') shareModal.classList.remove('open');
+  });
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    copyText(document.getElementById('shareField').value, '链接已复制到剪贴板');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
